@@ -1,0 +1,21 @@
+{
+  "rows": 5000,
+  "columns": 31,
+  "unique_orders": 5000,
+  "duplicate_rows": 0,
+  "duplicate_order_ids": 0,
+  "quantity_violations": 0,
+  "null_profit_margin_rows": 26,
+  "null_margin_with_nonzero_revenue": 0,
+  "formula_mismatches_over_one_paisa": {
+    "Total_Sales": 0,
+    "Return_Amount": 0,
+    "Net_Revenue": 0,
+    "Net_Quantity": 0,
+    "Product_Cost": 0,
+    "Damage_Loss": 0,
+    "Net_Profit": 0,
+    "Lost_Gross_Profit": 0,
+    "Return_Related_Loss": 0
+  }
+}
